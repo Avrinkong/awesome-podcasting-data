@@ -1,0 +1,12 @@
+name: "Vidmoat"
+description: "Browser-based AI video editor for video podcasts and other footage. Describe the edit and its agent, Otto, builds it on an editable multi-track timeline: speaker-aware cuts, word-timed captions, audio clean-up, music ducking and vertical clips for social. Freemium with paid creator and studio plans."
+source_url: "https://vidmoat.com/"
+category: "AI Editing"
+tags:
+  - "ai-editing"
+  - "freemium"
+  - "video-editing"
+  - "browser-based"
+icon_url: "https://icons.duckduckgo.com/ip3/vidmoat.com.ico"
+markdown: "## Pricing\n\nFreemium: free Hobby plan; paid plans from $19/mo.\n\n## Links\n\n- Website: <https://vidmoat.com/>\n- Pricing: <https://vidmoat.com/pricing>\n"
+updated_at: "2026-12-15 14:50"
